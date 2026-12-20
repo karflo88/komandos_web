@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="{{ description or 'Komando$ — Ciencia abierta.' }}">
+
+    <title>{{ title or 'Komando$ — Ciencia abierta' }}</title>
+
+    <link rel="icon" type="image/png" href="/img/logo.png">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="/" class="nav-brand">Komando$</a>
+
+            <ul>
+                <li><a href="/#tematicas">Temáticas</a></li>
+                <li><a href="/#youtube">YouTube</a></li>
+                <li><a href="/#acerca">Acerca</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        {{ content | safe }}
+    </main>
+
+    <footer class="site-footer">
+        <p>Komando$ — Ciencia abierta</p>
+        <p>Conocimiento libre, experimentación y documentación.</p>
+        <p>
+            Los contenidos de este sitio están bajo una licencia
+            <a rel="license"
+               href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">
+                Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)
+            </a>.
+        </p>
+    </footer>
+
+    <script src="/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Ciencia abierta",
+        "slug": "ciencia-abierta",
+        "description": "Investigación, documentación, acceso al conocimiento y prácticas científicas abiertas."
+    },
+    {
+        "name": "Bioacústica",
+        "slug": "bioacustica",
+        "description": "Comunicación acústica animal, paisajes sonoros, monitoreo acústico y ecología del sonido."
+    },
+    {
+        "name": "Radio",
+        "slug": "radio",
+        "description": "Radioafición, comunicaciones, radiodifusión, SDR y experimentación radioeléctrica."
+    },
+    {
+        "name": "Audio",
+        "slug": "audio",
+        "description": "Grabación, procesamiento de señales, equipos y experimentación sonora."
+    },
+    {
+        "name": "GNU/Linux",
+        "slug": "gnu-linux",
+        "description": "Software libre, sistemas GNU/Linux, administración y herramientas de código abierto."
+    },
+    {
+        "name": "Videojuegos",
+        "slug": "videojuegos",
+        "description": "Cultura de videojuegos, tecnología, sistemas y experimentación digital."
+    },
+    {
+        "name": "Herpetología",
+        "slug": "herpetologia",
+        "description": "Anfibios, reptiles, diversidad, ecología, conservación y recursos educativos."
+    },
+    {
+        "name": "Fuera de banda",
+        "slug": "fuera-de-banda",
+        "description": "Ideas, proyectos y otros temas que exploran más allá de nuestras áreas principales."
+    }
+]

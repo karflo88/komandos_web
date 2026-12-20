@@ -1,0 +1,415 @@
+
+/* ========================================
+   KOMANDO$ — CIENCIA ABIERTA
+   Identidad visual y estructura editorial
+   ======================================== */
+
+/* 1. Tipografías */
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Courier+Prime:wght@400;700&display=swap');
+
+
+/* 2. Variables globales */
+
+:root {
+    --color-background: #090909;
+    --color-surface: #141414;
+    --color-surface-hover: #1c1c1c;
+
+    --color-text: #ffffff;
+    --color-muted: #a0a0a0;
+
+    --color-accent: #f50012;
+    --color-border: #333333;
+
+    --font-main: 'IBM Plex Mono', monospace;
+    --font-editorial: 'Courier Prime', monospace;
+
+    --width-content: 1120px;
+
+    --spacing-small: 1rem;
+    --spacing-medium: 2rem;
+    --spacing-large: 4rem;
+}
+
+
+/* 3. Reinicio básico */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* 4. Elementos generales */
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--color-accent);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+p {
+    color: var(--color-muted);
+}
+
+
+/* 5. Encabezado y navegación */
+
+.site-header {
+    width: 100%;
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-background);
+}
+
+.main-nav {
+    max-width: var(--width-content);
+    min-height: 76px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.nav-brand {
+    color: var(--color-text);
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.nav-brand::after {
+    content: ".";
+    color: var(--color-accent);
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+}
+
+.main-nav li a {
+    color: var(--color-muted);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.main-nav li a:hover {
+    color: var(--color-accent);
+}
+
+
+/* 6. Contenido principal */
+
+main {
+    max-width: var(--width-content);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+
+/* 7. Portada */
+
+.hero {
+    min-height: 570px;
+    padding: 5rem 1rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.hero-logo {
+    width: min(100%, 540px);
+    margin-bottom: 2rem;
+}
+
+.hero-logo img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.hero h1 {
+    margin-bottom: 1rem;
+    color: var(--color-text);
+
+    font-family: var(--font-editorial);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.hero h1::after {
+    content: ".";
+    color: var(--color-accent);
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 0.95rem;
+}
+
+
+/* 8. Encabezados de sección */
+
+.section-header {
+    grid-column: 1 / -1;
+    margin-bottom: 1rem;
+}
+
+.section-header h2 {
+    margin-bottom: 0.5rem;
+
+    color: var(--color-text);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+.section-header h2::before {
+    content: "// ";
+    color: var(--color-accent);
+}
+
+.section-header p {
+    font-size: 0.85rem;
+}
+
+
+/* 9. Temáticas */
+
+.topics {
+    padding: var(--spacing-large) 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.topic {
+    min-height: 190px;
+    padding: 2rem;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-top: 2px solid var(--color-border);
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.topic:hover {
+    background-color: var(--color-surface-hover);
+    border-color: var(--color-accent);
+    transform: translateY(-3px);
+}
+
+.topic h3 {
+    margin-bottom: 1rem;
+
+    color: var(--color-text);
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.topic h3::first-letter {
+    color: var(--color-accent);
+}
+
+.topic p {
+    max-width: 480px;
+    font-family: var(--font-editorial);
+    font-size: 1rem;
+}
+
+
+/* Ciencia abierta y bioacústica: áreas prioritarias */
+
+.topic:nth-of-type(1),
+.topic:nth-of-type(2) {
+    border-top-color: var(--color-accent);
+}
+
+
+/* 10. YouTube */
+
+.youtube {
+    padding: var(--spacing-large) 0;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.youtube > a {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.8rem 1.2rem;
+
+    color: var(--color-text);
+    border: 1px solid var(--color-accent);
+
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.youtube > a:hover {
+    color: var(--color-text);
+    background-color: var(--color-accent);
+}
+
+
+/* 11. Acerca del proyecto */
+
+.about {
+    padding: var(--spacing-large) 0;
+}
+
+.about > p {
+    max-width: 750px;
+    font-family: var(--font-editorial);
+    font-size: 1.1rem;
+}
+
+
+/* 12. Pie de página */
+
+.site-footer {
+    padding: 2.5rem 1.5rem;
+
+    border-top: 1px solid var(--color-border);
+    text-align: center;
+}
+
+.site-footer p {
+    font-size: 0.75rem;
+}
+
+.site-footer p:first-child {
+    margin-bottom: 0.5rem;
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+
+/* 13. Accesibilidad */
+
+a:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 5px;
+}
+
+
+/* 14. Adaptación a móviles */
+
+@media (max-width: 700px) {
+
+    .main-nav {
+        flex-direction: column;
+        justify-content: center;
+        gap: 0.8rem;
+    }
+
+    .main-nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .main-nav li a {
+        font-size: 0.7rem;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 4rem 0.5rem;
+    }
+
+    .hero-logo {
+        width: min(100%, 400px);
+    }
+
+    .topics {
+        grid-template-columns: 1fr;
+    }
+
+    .topic {
+        min-height: auto;
+        padding: 1.5rem;
+    }
+
+    .section-header {
+        margin-bottom: 0.5rem;
+    }
+}
+
+
+/* 15. Preferencia por movimiento reducido */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+/* Enlaces de las tarjetas temáticas */
+
+.topic-link {
+    display: block;
+    min-height: 100%;
+    color: inherit;
+    text-decoration: none;
+}
+
+.topic-link h3 {
+    color: var(--color-text);
+}
+
+.topic-link p {
+    color: var(--color-text-secondary, var(--color-text));
+}

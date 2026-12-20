@@ -1,0 +1,49 @@
+---
+layout: layouts/base.njk
+pagination:
+    data: tematicas
+    size: 1
+    alias: tematica
+permalink: "{{ tematica.slug }}/index.html"
+---
+
+<section class="topics">
+
+    <header class="section-header">
+        <h1>{{ tematica.name }}</h1>
+        <p>{{ tematica.description }}</p>
+    </header>
+
+    {% set hayArticulos = false %}
+
+    {% for post in collections.posts %}
+
+        {% if post.data.category == tematica.name %}
+
+            {% set hayArticulos = true %}
+
+             <a class="topic" href="{{ post.url }}">
+
+                <h2>
+                    {{ post.data.title }}
+                </h2>
+
+                <p>
+                    {{ post.data.description }}
+                </p>
+
+                <p>
+                    {{ post.date | readableDate }}
+                </p>
+
+            </a>
+
+        {% endif %}
+
+    {% endfor %}
+
+    {% if not hayArticulos %}
+        <p>Todavía no hay publicaciones en esta temática.</p>
+    {% endif %}
+
+</section>
