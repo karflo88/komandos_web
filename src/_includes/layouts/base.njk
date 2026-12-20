@@ -10,20 +10,20 @@
 
     <title>{{ title or 'Komando$ — Ciencia abierta' }}</title>
 
-    <link rel="icon" type="image/png" href="/img/logo.png">
-    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" type="image/png" href="{{ '/img/logo.png' | url }}">
+    <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
 </head>
 
 <body>
 
     <header class="site-header">
         <nav class="main-nav" aria-label="Navegación principal">
-            <a href="/" class="nav-brand">Komando$</a>
+            <a href="{{ '/' | url }}" class="nav-brand">Komando$</a>
 
             <ul>
-                <li><a href="/#tematicas">Temáticas</a></li>
-                <li><a href="/#youtube">YouTube</a></li>
-                <li><a href="/#acerca">Acerca</a></li>
+                <li><a href="{{ '/' | url }}#tematicas">Temáticas</a></li>
+                <li><a href="{{ '/' | url }}#youtube">YouTube</a></li>
+                <li><a href="{{ '/' | url }}#acerca">Acerca</a></li>
             </ul>
         </nav>
     </header>
@@ -44,7 +44,7 @@
         </p>
     </footer>
 
-    <script src="/js/main.js"></script>
+    <script src="{{ '/js/main.js' | url }}"></script>
 
 </body>
 </html>

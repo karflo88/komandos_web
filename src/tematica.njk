@@ -22,7 +22,7 @@ permalink: "{{ tematica.slug }}/index.html"
 
             {% set hayArticulos = true %}
 
-             <a class="topic" href="{{ post.url }}">
+             <a class="topic" href="{{ post.url | url }}">
 
                 <h2>
                     {{ post.data.title }}

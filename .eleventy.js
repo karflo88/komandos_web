@@ -34,6 +34,7 @@ module.exports = function (eleventyConfig) {
     });
 
     return {
+        pathPrefix: "/komandos_web/",
         // Directorios del proyecto
         dir: {
             input: "src",
